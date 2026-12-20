@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Emmanuel Iliya Hyelda — exploring engineering, forex trading, digital skills and entrepreneurship.">
+  <meta name="theme-color" content="#090909">
+  <title>Adamawacitizens | Emmanuel Iliya Hyelda</title>
+  <style>
+    :root{--bg:#090909;--panel:#131313;--gold:#d6ad55;--gold2:#f0d28b;--text:#f5f2eb;--muted:#aaa49a;--line:rgba(214,173,85,.23)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:2px;font-size:1.12rem}.brand span{color:var(--gold)}
+    .links{display:flex;gap:25px;font-size:.9rem;color:#d4d0c8}.links a:hover{color:var(--gold)}
+    .hero{min-height:calc(100vh - 76px);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;padding:75px 0}
+    .eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:.76rem;font-weight:700}
+    h1{font-size:clamp(2.8rem,6vw,5.6rem);line-height:1.04;letter-spacing:-2px;margin:18px 0}
+    h1 span,.gold{color:var(--gold)}
+    .lead{font-size:1.12rem;color:#c4beb3;max-width:610px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 21px;border:1px solid var(--gold);border-radius:4px;font-weight:700}
+    .btn.primary{background:var(--gold);color:#100e09}.btn:hover{transform:translateY(-2px)}
+    .portrait{position:relative;max-width:420px;margin:auto}
+    .portrait:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:0}
+    .portrait img{position:relative;z-index:1;width:100%;height:540px;object-fit:cover;object-position:center 25%;display:block;filter:saturate(.86)}
+    section{padding:88px 0;border-top:1px solid rgba(255,255,255,.06)}
+    .section-tag{color:var(--gold);font-size:.76rem;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+    h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0 25px;line-height:1.15}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}
+    .copy{color:var(--muted);font-size:1.03rem}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:6px}
+    .card .num{color:var(--gold);font-size:.8rem;letter-spacing:2px}.card h3{margin:8px 0 5px}.card p{color:var(--muted);margin:0;font-size:.93rem}
+    .note{border-left:3px solid var(--gold);padding:15px 20px;background:#111;color:#c8c1b5;margin-top:24px}
+    .contact-box{background:linear-gradient(135deg,#17140e,#101010);border:1px solid var(--line);padding:35px;border-radius:7px}
+    footer{padding:28px 0;color:#89847b;border-top:1px solid var(--line);font-size:.85rem}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.links{gap:12px;font-size:.78rem}.hero{grid-template-columns:1fr;padding:55px 0}.portrait{width:min(85%,390px)}.portrait img{height:440px}.about-grid{grid-template-columns:1fr;gap:25px}}
+    @media(max-width:460px){.links a:nth-child(2),.links a:nth-child(3){display:none}.cards{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">ADAMAWA<span>CITIZENS</span></a>
+  <div class="links"><a href="#about">About</a><a href="#interests">Interests</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Personal Portfolio · Open to Opportunities</div>
+      <h1>Emmanuel<br><span>Iliya Hyelda.</span></h1>
+      <p class="lead">Curious, driven and committed to continuous growth. Exploring engineering, forex trading, digital skills and entrepreneurship while building knowledge, practical ability and meaningful opportunities.</p>
+      <div class="actions"><a class="btn primary" href="#about">Discover My Journey</a><a class="btn" href="#contact">Get In Touch</a></div>
+    </div>
+    <div class="portrait"><img src="assets/emmanuel-iliya-hyelda.jpg" alt="Portrait of Emmanuel Iliya Hyelda"></div>
+  </div>
+
+  <section id="about"><div class="wrap about-grid">
+    <div><div class="section-tag">A little about me</div><h2>Driven by learning.<br><span class="gold">Focused on growth.</span></h2></div>
+    <div><p class="copy">My name is Emmanuel Iliya Hyelda. This is my professional space on the web — a place to introduce myself, document my development and share the interests and projects that shape my journey.</p>
+    <p class="copy">I believe progress comes through curiosity, discipline and the willingness to keep learning. I am interested in applying knowledge to practical challenges and creating opportunities through technology, business and innovation.</p></div>
+  </div></section>
+
+  <section id="interests"><div class="wrap">
+    <div class="section-tag">Areas of interest</div><h2>What I'm exploring</h2>
+    <div class="cards">
+      <article class="card"><div class="num">01 / ENGINEERING</div><h3>Engineering</h3><p>Understanding technical principles and how engineering ideas can solve real-world problems.</p></article>
+      <article class="card"><div class="num">02 / FINANCIAL MARKETS</div><h3>Forex Trading</h3><p>Studying the financial markets, price behaviour, risk awareness and trading discipline.</p></article>
+      <article class="card"><div class="num">03 / TECHNOLOGY</div><h3>Digital Skills</h3><p>Developing useful digital capabilities and learning how technology can create value.</p></article>
+      <article class="card"><div class="num">04 / BUSINESS</div><h3>Entrepreneurship</h3><p>Exploring business ideas, practical problem-solving and opportunities to build something valuable.</p></article>
+    </div>
+  </div></section>
+
+  <section id="journey"><div class="wrap">
+    <div class="section-tag">My professional journey</div><h2>Learning is part of the journey.</h2>
+    <p class="copy" style="max-width:760px">This portfolio will grow as I complete projects, gain experience, develop new skills and reach new milestones. Check back for updates to my work and achievements.</p>
+    <div class="cards" style="margin-top:24px">
+      <article class="card"><div class="num">EDUCATION</div><h3>National Diploma</h3><p>Pharmaceutical Technology</p></article>
+      <article class="card"><div class="num">CURRENT STUDIES</div><h3>Civil Engineering</h3><p>Currently pursuing further studies in Civil Engineering.</p></article>
+    </div>
+    <div class="note">I'm building this space to present my progress honestly. Further details about certifications, experience and completed projects will be added as they are ready.</div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-tag">Let's connect</div><h2>Have an opportunity or an idea?</h2>
+    <div class="contact-box">
+      <p class="copy">I'm interested in meaningful connections, learning opportunities and professional collaboration.</p>
+      <p><strong class="gold">WhatsApp:</strong> <a href="https://wa.me/2348125480097" target="_blank" rel="noopener">+234 812 548 0097</a></p>
+      <p><strong class="gold">Email:</strong> <a href="mailto:emmanueliliya40@gmail.com">emmanueliliya40@gmail.com</a></p>
+      <p><strong class="gold">Facebook:</strong> Emmanuel Iliya Hyelda <span style="color:#aaa49a">(profile link can be added later)</span></p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Adamawacitizens · Emmanuel Iliya Hyelda</span><span>Built with purpose. Growing with every step.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
